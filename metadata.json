@@ -1,0 +1,6 @@
+{
+  "name": "EasyToolHub",
+  "description": "Free, private online tools for text analysis, everyday calculators, image resizing and compression, and PDF merging and splitting—all processed directly in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
